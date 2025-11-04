@@ -43,6 +43,10 @@ def init():
     zombies = [Zombie() for _ in range(4)]
     game_world.add_objects(zombies, 1)
 
+    # 좀비와 소년 충돌
+    game_world.add_collision_pair('zombie:boy', None, boy)
+    for zombie in zombies:
+        game_world.add_collision_pair('zombie:boy', zombie, None)
 
 def update():
     game_world.update()

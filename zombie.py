@@ -69,5 +69,4 @@ class Zombie:
                 self.y = 100
             else:
                 game_world.remove_object(self)
-
         pass

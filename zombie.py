@@ -62,7 +62,7 @@ class Zombie:
         pass
 
     def handle_collision(self, group, other):
-        if group == 'zombie:ball':
+        if group == 'zombie:ball' and other.stopped == False:
             if self.damage == 0:
                 self.damage += 1
                 self.size = 100
